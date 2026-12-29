@@ -1,13 +1,26 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <!-- Base application theme. -->
     <style name="Base.Theme.CovidTracker" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <item name="colorPrimary">@color/color_primary</item>
-        <item name="colorPrimaryVariant">@color/color_primary_dark</item>
-
-        <item name="colorSecondary">@color/color_primary_dark</item>
-        <item name="colorSecondaryVariant">@color/color_primary_dark</item>
+        <item name="colorPrimary">@color/blue_pie</item>
+        <item name="colorPrimaryVariant">@color/hero_end</item>
+        <item name="colorSecondary">@color/blue_pie</item>
+        <item name="android:windowBackground">@color/screen_bg</item>
+        <item name="android:statusBarColor">@color/hero_start</item>
+        <item name="android:navigationBarColor">@color/screen_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
     <style name="Theme.CovidTracker" parent="Base.Theme.CovidTracker" />
+
+    <!-- Country picker sheet-style theme -->
+    <style name="Theme.CovidTracker.CountryPicker" parent="Theme.CovidTracker">
+        <item name="android:statusBarColor">@color/screen_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Rounded flag image shape -->
+    <style name="ShapeAppearance.CovidTracker.Flag" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">6dp</item>
+    </style>
 </resources>

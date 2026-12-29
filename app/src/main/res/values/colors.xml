@@ -1,23 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Core surfaces (Apple grouped light palette) -->
+    <color name="screen_bg">#F2F2F7</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E5E5EA</color>
+    <color name="classic_stroke">#1E1E30</color>
+    <color name="search_bg">#E9E9EE</color>
+
+    <!-- Text hierarchy -->
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#6C6C70</color>
+    <color name="text_tertiary">#8E8E93</color>
+
+    <!-- Hero dark header -->
+    <color name="hero_start">#141824</color>
+    <color name="hero_end">#1E2538</color>
+    <color name="hero_chip_bg">#24FFFFFF</color>
+    <color name="hero_chip_stroke">#33FFFFFF</color>
+    <color name="hero_text_secondary">#B0B8CC</color>
+
+    <!-- Legacy / brand aliases -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="light_gray">#C7C7CC</color>
+    <color name="border_color">#E5E5EA</color>
+    <color name="color_primary">#141824</color>
+    <color name="color_primary_dark">#1E2538</color>
 
-    <color name="light_gray">#AFACAC</color>
-    <color name="border_color">#1E1E30</color>
+    <!-- Semantic stat accents (iOS vibrant palette) -->
+    <color name="yellow">#FF9F0A</color>
+    <color name="blue_pie">#0A84FF</color>
+    <color name="green_pie">#30D158</color>
+    <color name="red_pie">#FF453A</color>
+    <color name="pink">#5E5CE6</color>
 
-    <color name="color_primary">#161625</color>
-    <color name="color_primary_dark">#1E1E30</color>
+    <!-- Subtle tinted badge backgrounds -->
+    <color name="tint_yellow">#1AFF9F0A</color>
+    <color name="tint_blue">#1A0A84FF</color>
+    <color name="tint_green">#1A30D158</color>
+    <color name="tint_red">#1AFF453A</color>
+    <color name="tint_pink">#1A5E5CE6</color>
 
-    <color name="green">#7EC544</color>
-    <color name="yellow">#FBC233</color>
-    <color name="red">#F6404F</color>
-    <color name="blue">#78DBF3</color>
-    <color name="pink">#F375B5</color>
-    <color name="orange">#FF7100</color>
-    <color name="blue_pie">#007afe</color>
-    <color name="red_pie">#F6404F</color>
-    <color name="green_pie">#08a045</color>
+    <!-- Badge ink (accessible on light tint) -->
+    <color name="ink_yellow">#C97700</color>
+    <color name="ink_green">#1B8A3C</color>
+    <color name="ink_red">#D72B22</color>
 
-
+    <!-- Existing unused aliases kept for safety -->
+    <color name="green">#30D158</color>
+    <color name="red">#FF453A</color>
+    <color name="blue">#0A84FF</color>
+    <color name="orange">#FF9F0A</color>
 </resources>

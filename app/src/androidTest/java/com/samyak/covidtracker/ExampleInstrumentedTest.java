@@ -1,4 +1,4 @@
-package com.arrowwould.covidtracker;
+package com.samyak.covidtracker;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.arrowwould.covidtracker", appContext.getPackageName());
+        assertEquals("com.samyak.covidtracker", appContext.getPackageName());
     }
 }

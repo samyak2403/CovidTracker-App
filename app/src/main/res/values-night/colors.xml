@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core surfaces (Apple grouped dark palette) -->
+    <color name="screen_bg">#000000</color>
+    <color name="card_bg">#1C1C1E</color>
+    <color name="card_stroke">#2C2C2E</color>
+    <color name="classic_stroke">#3A3A4A</color>
+    <color name="search_bg">#1C1C1E</color>
+
+    <!-- Text hierarchy -->
+    <color name="text_primary">#F2F2F7</color>
+    <color name="text_secondary">#98989D</color>
+    <color name="text_tertiary">#636366</color>
+
+    <!-- Hero dark header -->
+    <color name="hero_start">#0D1017</color>
+    <color name="hero_end">#181D2B</color>
+    <color name="hero_chip_bg">#22FFFFFF</color>
+    <color name="hero_chip_stroke">#30FFFFFF</color>
+    <color name="hero_text_secondary">#98A2B8</color>
+
+    <!-- Legacy / brand aliases -->
+    <color name="border_color">#2C2C2E</color>
+    <color name="color_primary">#0D1017</color>
+    <color name="color_primary_dark">#181D2B</color>
+
+    <!-- Badge ink (brighter for dark mode legibility) -->
+    <color name="ink_yellow">#FFB340</color>
+    <color name="ink_green">#4CD972</color>
+    <color name="ink_red">#FF6961</color>
+
+    <!-- Subtle tinted badge backgrounds -->
+    <color name="tint_yellow">#26FF9F0A</color>
+    <color name="tint_blue">#260A84FF</color>
+    <color name="tint_green">#2630D158</color>
+    <color name="tint_red">#26FF453A</color>
+    <color name="tint_pink">#265E5CE6</color>
+</resources>

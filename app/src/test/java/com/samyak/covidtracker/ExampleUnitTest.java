@@ -1,4 +1,4 @@
-package com.arrowwould.covidtracker;
+package com.samyak.covidtracker;
 
 import org.junit.Test;
 

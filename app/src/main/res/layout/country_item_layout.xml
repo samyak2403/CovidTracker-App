@@ -1,61 +1,125 @@
 <?xml version="1.0" encoding="utf-8"?>
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginHorizontal="8dp"
-    android:layout_marginTop="8dp"
-    android:elevation="3dp">
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="4dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/card_bg"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0.5dp"
+    app:strokeColor="@color/card_stroke"
+    app:strokeWidth="0.75dp">
 
-    <RelativeLayout
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginHorizontal="12dp"
-        android:layout_marginVertical="7dp">
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="12dp">
 
         <TextView
             android:id="@+id/sno"
-            android:layout_width="40dp"
+            android:layout_width="28dp"
             android:layout_height="wrap_content"
-            android:layout_alignParentStart="true"
-            android:layout_centerVertical="true"
-            android:layout_marginEnd="12dp"
             android:fontFamily="@string/regular"
-            android:text="123"
-            android:textColor="@color/black"
-            android:textSize="@dimen/text_size" />
+            android:fontFeatureSettings="tnum"
+            android:text="1"
+            android:textColor="@color/text_tertiary"
+            android:textSize="12sp" />
 
-        <ImageView
-            android:id="@+id/counteryImage"
-            android:layout_toEndOf="@id/sno"
-            android:layout_width="70dp"
-            android:layout_height="45dp"
-            android:layout_centerVertical="true" />
+        <FrameLayout
+            android:layout_width="42dp"
+            android:layout_height="28dp">
 
-        <TextView
-            android:id="@+id/counteryName"
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/countryFlag"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.CovidTracker.Flag"
+                app:strokeColor="@color/card_stroke"
+                app:strokeWidth="0.5dp" />
+
+            <ImageView
+                android:id="@+id/globeIcon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/avatar_badge"
+                android:importantForAccessibility="no"
+                android:padding="4dp"
+                android:src="@drawable/ic_globe"
+                android:visibility="gone" />
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/counteryName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@string/bold"
+                android:letterSpacing="-0.01"
+                android:maxLines="1"
+                android:text="Global"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/countryRegion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:fontFamily="@string/regular"
+                android:maxLines="1"
+                android:text="Worldwide"
+                android:textColor="@color/text_tertiary"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_toEndOf="@id/counteryImage"
-            android:layout_centerVertical="true"
-            android:layout_marginEnd="12dp"
-            android:fontFamily="@string/regular"
-            android:text="India"
-            android:textColor="@color/black"
-            android:textSize="@dimen/text_size" />
+            android:gravity="end"
+            android:orientation="vertical">
 
-        <TextView
-            android:id="@+id/counteryCases"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_centerVertical="true"
-            android:layout_marginEnd="12dp"
-           android:layout_alignParentEnd="true"
-            android:fontFamily="@string/regular"
-            android:text="1233313"
-            android:textColor="@color/black"
-            android:textSize="@dimen/text_size" />
+            <TextView
+                android:id="@+id/counteryCases"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@string/bold"
+                android:fontFeatureSettings="tnum"
+                android:text="779,884,552"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp" />
 
+            <TextView
+                android:id="@+id/countryDelta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@string/bold"
+                android:fontFeatureSettings="tnum"
+                android:text="+48,822 (7d)"
+                android:textColor="@color/ink_yellow"
+                android:textSize="11sp"
+                android:visibility="gone" />
 
-    </RelativeLayout>
+        </LinearLayout>
+
+    </LinearLayout>
 
 </com.google.android.material.card.MaterialCardView>
